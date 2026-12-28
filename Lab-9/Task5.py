@@ -1,5 +1,4 @@
 marks = [70, 85, 90, 60, 85, 75]
-
 marks.sort()
 print("Ascending:", marks)
 
